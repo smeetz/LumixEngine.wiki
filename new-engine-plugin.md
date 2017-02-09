@@ -7,7 +7,8 @@ LUMIX_PLUGIN_ENTRY(<plugin_name>)
 }
 ```
  - integrate
-  * make sure dll is in same dir as executables
   * with editor: in `src/editor/world_editor.cpp`, find constructor, add plugin name to `plugins` array
   * with app: in `src/app/main_win.cpp`, find 'void init()', find list of `m_engine->getPluginManager().load("..");` stmts, add your own, name must match `<plugin_name>`
- - load yourself: run `studio.exe` with `-plugin` option
+ - load via command line
+  * make sure dll is in same dir as executables
+  * run `studio.exe` with `-plugin` option
